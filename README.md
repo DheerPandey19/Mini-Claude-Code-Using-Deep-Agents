@@ -135,8 +135,3 @@ Not built yet (sensible next lessons):
 - Extra specialists (e.g. a reviewer)
 - Tests (no pytest suite in this repo)
 
-## FAQ
-
-- **What models can I use?** Any OpenAI-compatible model via `OPENAI_MODEL` in `.env` (prefixed as `openai:…` if you omit the provider).
-- **How do I update dependencies?** Change `pyproject.toml` and run `pip install -e .`.
-- **Why does chat remember the last session?** SQLite + a saved `thread_id`. Use `/new` or `--thread some-id` for a blank conversation.
